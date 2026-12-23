@@ -1,3 +1,4 @@
+[繁體中文](README.zh-TW.md) | English
 <div align="center">
 
 # Subtitle Studio
