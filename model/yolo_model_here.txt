@@ -1,0 +1,3 @@
+Place the trained YOLO subtitle-detection weights in this directory.
+Expected filename: subtitle_yolo.pt
+The model weights are not included in this repository.

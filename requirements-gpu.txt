@@ -1,0 +1,18 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+--extra-index-url https://www.paddlepaddle.org.cn/packages/stable/cu126/
+
+torch==2.6.0+cu126
+torchvision==0.21.0+cu126
+torchaudio==2.11.0+cu126
+
+paddlepaddle-gpu==3.3.1
+paddleocr==3.7.0
+paddlex==3.7.2
+
+ultralytics==8.4.153
+pysrt==1.1.2
+tqdm
+
+google-genai == 2.12.1
+
+gradio>=6.0,<7
