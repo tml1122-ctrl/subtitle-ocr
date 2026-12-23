@@ -1,3 +1,4 @@
+繁體中文 | [English](README.md)
 <div align="center">
 
 # Subtitle Studio｜字幕工作檯
